@@ -1,9 +1,7 @@
+import Image from 'next/image';
+import Link from 'next/link';
 import { FaImage, FaInstagram } from 'react-icons/fa6';
 import styles from './mainPage.module.css';
-import { SiEventstore, SiKofi } from 'react-icons/si';
-import Image from 'next/image';
-import { BiSolidShoppingBag } from 'react-icons/bi';
-import Link from 'next/link';
 
 export default function Home() {
   const cardWidth = 'w-80 md:w-96';
