@@ -7,9 +7,10 @@ type Props = {
   src: string;
   slug?: string;
   single?: boolean;
+  loading?: "eager" | "lazy";
 };
 
-const CoverImage = ({ title, src, slug, single=false }: Props) => {
+const CoverImage = ({ title, src, slug, single=false, loading="lazy" }: Props) => {
   const image = (
     <Image
       src={src}
@@ -21,7 +22,7 @@ const CoverImage = ({ title, src, slug, single=false }: Props) => {
       width={1000}
       height={1300}
       sizes={single? "(min-width: 768px) 997px, 100vw" : "(min-width: 768px) 997px, 100vw"}
-      loading={single ? "eager" : "lazy"}
+      loading={loading}
     />
   );
   return (
