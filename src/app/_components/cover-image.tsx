@@ -18,8 +18,9 @@ const CoverImage = ({ title, src, slug, single=false }: Props) => {
         "transition-shadow duration-200 md:h-200 w-auto object-contain": slug,
         "w-full shadow-sm": !slug
       })}
-      width={1300}
-      height={630}
+      width={1000}
+      height={1300}
+      sizes={single? "(min-width: 768px) 997px, 100vw" : "(min-width: 768px) 997px, 100vw"}
       loading={single ? "eager" : "lazy"}
     />
   );

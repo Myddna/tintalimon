@@ -1,5 +1,4 @@
 import { GalleryItem } from '@/interfaces/galleryItem';
-import markdownStyles from './markdown-styles.module.css';
 import Image from 'next/image';
 
 type Props = {
@@ -11,7 +10,7 @@ export function PostGallery({ gallery }: Props) {
     <div className="w-full grid grid-cols-1 gap-6 md:grid-cols-2">
       {gallery.map((item, idx) => {
         return (
-          <div>
+          <div key={idx}>
             <Image
               src={item.url}
               width={1300}
