@@ -6,7 +6,7 @@ type Props = {
   title: string;
   src: string;
   slug?: string;
-  single: boolean;
+  single?: boolean;
 };
 
 const CoverImage = ({ title, src, slug, single=false }: Props) => {
