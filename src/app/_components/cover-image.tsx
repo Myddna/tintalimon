@@ -6,24 +6,27 @@ type Props = {
   title: string;
   src: string;
   slug?: string;
+  single: boolean;
 };
 
-const CoverImage = ({ title, src, slug }: Props) => {
+const CoverImage = ({ title, src, slug, single=false }: Props) => {
   const image = (
     <Image
       src={src}
       alt={`Cover Image for ${title}`}
-      className={cn("shadow-sm w-full", {
-        "hover:shadow-lg transition-shadow duration-200": slug,
+      className={cn("", {
+        "transition-shadow duration-200 h-200 w-auto object-contain": slug,
+        "w-full shadow-sm": !slug
       })}
       width={1300}
       height={630}
+      loading={single ? "eager" : "lazy"}
     />
   );
   return (
     <div className="sm:mx-0">
       {slug ? (
-        <Link href={`/posts/${slug}`} aria-label={title}>
+        <Link href={`/gallery/${slug}`} aria-label={title}>
           {image}
         </Link>
       ) : (

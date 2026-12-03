@@ -7,6 +7,7 @@ import Container from "@/app/_components/container";
 import Header from "@/app/_components/header";
 import { PostBody } from "@/app/_components/post-body";
 import { PostHeader } from "@/app/_components/post-header";
+import { PostGallery } from "@/app/_components/post-gallery";
 
 export default async function Post(props: Params) {
   const params = await props.params;
@@ -22,16 +23,20 @@ export default async function Post(props: Params) {
     <main>
       <Alert preview={post.preview} />
       <Container>
-        <Header />
-        <article className="mb-32">
+        <Header galleryIndex={false} />
+        <article className="mb-16 lg:w-8/12 mx-auto">
           <PostHeader
             title={post.title}
             coverImage={post.coverImage}
             date={post.date}
             author={post.author}
+            technicalData={post.technicalData}
           />
           <PostBody content={content} />
         </article>
+        <div className="mb-16 lg:w-11/12 mx-auto">
+          {post.gallery && <PostGallery gallery={post.gallery} />}
+        </div>
       </Container>
     </main>
   );
