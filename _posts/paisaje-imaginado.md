@@ -1,5 +1,5 @@
 ---
-title: "Imagined landscape"
+title: "Paisaje Imaginado / Imagined landscape"
 excerpt: "Does this landscape exist...?"
 coverImage: "/assets/gallery/paisaje-imaginado/cover.jpg"
 date: "2024-06-18T10:00:00.000Z"

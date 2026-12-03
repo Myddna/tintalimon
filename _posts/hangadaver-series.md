@@ -1,6 +1,6 @@
 ---
 title: "'Hangadáver' series"
-excerpt: "Collaborative series with Mokubayas"
+excerpt: "Collaborative series with 'Mokubayas' printmaking group."
 coverImage: "/assets/gallery/hangadaver/cover.jpg"
 date: "2026-10-15T10:00:00.000Z"
 ogImage:

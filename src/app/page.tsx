@@ -8,7 +8,7 @@ import Link from 'next/link';
 export default function Home() {
   const cardWidth = 'w-80 md:w-96';
   const commonCardStyle =
-    `shadow-md rounded-lg absolute aspect-meishi ${cardWidth} ` +
+    `shadow-md rounded-lg md:absolute aspect-meishi ${cardWidth} ` +
     't-0 r-0 b-0 l-0 p-8 flex flex-col items-center justify-center ' +
     'bg-lemon-400';
   return (
@@ -18,7 +18,7 @@ export default function Home() {
         className={`${styles.card__content} relative ${cardWidth} aspect-meishi text-center transition-transform duration-1000`}
       >
         {/* Front */}
-        <div className={`${styles.card__front} ${commonCardStyle} text-white`}>
+        <div className={`${styles.card__front} ${commonCardStyle}`}>
           <Image
             className={styles.card__logo}
             src={'/TintaLimon-Web.svg'}
@@ -33,20 +33,21 @@ export default function Home() {
 
         {/* back */}
         <div
-          className={`${styles.card__back} ${commonCardStyle} text-black text-lg`}
+          className={`${styles.card__back} ${commonCardStyle} text-black md:text-lg`}
         >
-          <div className="mb-4 bg-paleblue-400 px-4 py-1 rounded-md font-bold">
-            Relief printmaking
+          <div className="mb-4 px-4 py-1 font-bold md:text-2xl">
+            Relief printmaker
           </div>
-          <ul>
+          <ul className='mb-3'>
             <li>Mokuhanga (木版画)</li>
             <li>Linocut</li>
           </ul>
+          <div className='text-sm'>Saragossa, Spain</div>
         </div>
       </div>
-      <div className="flex items-center gap-2 mt-3">
+      <div className="flex flex-col items-center gap-2 mt-3">
         <Link
-          className="flex items-center gap-1 hover:underline hover:underline-offset-4 hover:text-cinnamon-400 text-sm"
+          className="text-lg flex items-center gap-1 hover:underline hover:underline-offset-4 hover:text-cinnamon-400"
           href="https://instagram.com/tinta.limon"
           target="_blank"
           rel="noopener noreferrer"
@@ -55,14 +56,14 @@ export default function Home() {
           Instagram
         </Link>
         <Link
-          className="flex items-center gap-1 hover:underline hover:underline-offset-4 hover:text-cinnamon-400 text-sm"
+          className="text-lg flex items-center gap-1 hover:underline hover:underline-offset-4 hover:text-cinnamon-400"
           href="/gallery"
         >
           <FaImage />
-          My Prints
+          Print Gallery
         </Link>
       </div>
-      <div className="flex items-center gap-2 mt-1">
+      {/* <div className="flex items-center gap-2 mt-1">
         <Link
           className="flex items-center gap-1 hover:underline hover:underline-offset-4 hover:text-cinnamon-400 text-sm"
           href="https://figbilbao.com/"
@@ -72,7 +73,7 @@ export default function Home() {
           <BiSolidShoppingBag />
           Buy my prints at FIG Bilbao 2026 (26 - 29 November)
         </Link>
-      </div>
+      </div> */}
     </div>
   );
 }

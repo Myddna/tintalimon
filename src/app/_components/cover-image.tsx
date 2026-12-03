@@ -13,9 +13,9 @@ const CoverImage = ({ title, src, slug, single=false }: Props) => {
   const image = (
     <Image
       src={src}
-      alt={`Cover Image for ${title}`}
+      alt={`Cover Image for "${title}"`}
       className={cn("", {
-        "transition-shadow duration-200 h-200 w-auto object-contain": slug,
+        "transition-shadow duration-200 md:h-200 w-auto object-contain": slug,
         "w-full shadow-sm": !slug
       })}
       width={1300}
